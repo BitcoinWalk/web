@@ -53,7 +53,8 @@
 .guideDelivery p{margin:0 0 8px;line-height:1.5}
 .guideDeliveryBody>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
 .guideDelivery button{min-height:44px;padding:8px 12px;border:1px solid currentColor;border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer}
-.guideDelivery summary{padding:12px 0;cursor:pointer}
+.guideDelivery>summary,.guideDeliveryBody summary{cursor:pointer}
+.guideDeliveryBody summary{padding:12px 0}
 .guideDelivery a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .guideDelivery :is(button,a,summary):focus-visible{outline:2px solid #f7931a;outline-offset:3px}
 @media(max-width:760px){.guideDelivery{margin:4px 8px 6px}.guideDelivery>summary{flex-wrap:wrap;gap:2px 8px;padding-block:6px}.guideDelivery>summary>span{order:3;flex-basis:100%}.guideDeliveryBody>div{align-items:stretch}.guideDelivery button{flex:1 1 140px}}
