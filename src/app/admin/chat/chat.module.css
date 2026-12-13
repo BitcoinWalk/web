@@ -41,3 +41,11 @@
 .historyControl button{min-height:44px;padding:8px 16px;border:1px solid #d6dce1;border-radius:8px;background:#fff;color:inherit;font:inherit;cursor:pointer}
 .historyControl button:focus-visible{outline:2px solid #f7931a;outline-offset:3px}
 .historyControl button:active{transform:scale(.98)}
+.guideDelivery{margin:12px 20px;padding:14px 16px;border:1px solid var(--border,#d6dce1);border-radius:10px;background:var(--surface,#fff);color:var(--text,#20252b);font-size:.875rem;overflow-wrap:anywhere}
+.guideDelivery p{margin:0 0 8px;line-height:1.5}
+.guideDelivery>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.guideDelivery button{min-height:44px;padding:8px 12px;border:1px solid currentColor;border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.guideDelivery summary{padding:12px 0;cursor:pointer}
+.guideDelivery a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.guideDelivery :is(button,a,summary):focus-visible{outline:2px solid #f7931a;outline-offset:3px}
+@media(max-width:760px){.guideDelivery{margin:8px;padding:12px}.guideDelivery>div{align-items:stretch}.guideDelivery button{flex:1 1 140px}}
